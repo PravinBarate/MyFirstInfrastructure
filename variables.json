@@ -1,0 +1,13 @@
+{
+    "region": "us-east-1",
+    "instanceType": "t3.micro",
+    "amiId": "ami-0e3c2921641a4a215",
+    "keyName": "my-key-pair",
+    "securityGroupIds": ["sg-0123456789abcdef0"],
+    "subnetId": "subnet-0abcdef1234567890",
+    "tags": {
+        "Environment": "Development",
+        "Project": "MyProject",
+        "Name": "Pravin-test"
+    }  
+}
